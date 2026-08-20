@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin Dashboard — Rida</title>
+<link rel="icon" href="data:," />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#06060c; --surface:#0b0b15; --accent:#7c5cff; --accent2:#4cc9f0; }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; background:var(--ink); color:#e4e4e7;
+    font-family:'Inter',sans-serif; line-height:1.6;
+  }
+  .wrap { max-width:1100px; margin:0 auto; padding:32px 24px 96px; }
+  .back {
+    display:inline-flex; align-items:center; gap:8px; color:#a1a1aa;
+    text-decoration:none; font-family:'JetBrains Mono',monospace; font-size:13px;
+    padding:8px 14px; border:1px solid rgba(255,255,255,.1); border-radius:999px;
+    transition:.2s;
+  }
+  .back:hover { color:#fff; border-color:rgba(255,255,255,.3); background:rgba(255,255,255,.05); }
+  h1 {
+    font-family:'Sora',sans-serif; font-weight:800; font-size:clamp(28px,5vw,48px);
+    margin:28px 0 8px; letter-spacing:-.01em;
+  }
+  .sub { color:#a1a1aa; max-width:640px; margin:0 0 40px; font-size:15px; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 40px; }
+  .tag {
+    font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.05em;
+    padding:6px 12px; border-radius:999px; border:1px solid rgba(124,92,255,.3);
+    background:rgba(124,92,255,.1); color:#c4b5fd;
+  }
+  .gallery { display:flex; flex-direction:column; gap:28px; }
+  .gallery figure {
+    margin:0; border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,.08);
+    background:var(--surface);
+  }
+  .gallery img { display:block; width:100%; height:auto; }
+  .gallery figcaption {
+    padding:12px 18px; font-family:'JetBrains Mono',monospace; font-size:11px;
+    color:#71717a; letter-spacing:.05em; text-transform:uppercase; border-top:1px solid rgba(255,255,255,.06);
+  }
+  footer { margin-top:64px; text-align:center; }
+  footer a {
+    display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:999px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2)); color:#06060c; font-weight:600;
+    text-decoration:none; font-size:14px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../../index.html#work">&larr; Back to Portfolio</a>
+    <h1>Admin Dashboard</h1>
+    <p class="sub">A data-rich admin panel with analytics widgets, tables and management screens built for clarity.</p>
+    <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+    <div class="gallery">
+      <figure>
+        <img src="images/Admin Dashboard (1).png" alt="Admin Dashboard 1" loading="lazy" />
+        <figcaption>Admin Dashboard — Screen 1 of 4</figcaption>
+      </figure>
+      <figure>
+        <img src="images/Admin Dashboard (2).png" alt="Admin Dashboard 2" loading="lazy" />
+        <figcaption>Admin Dashboard — Screen 2 of 4</figcaption>
+      </figure>
+      <figure>
+        <img src="images/Admin Dashboard (3).png" alt="Admin Dashboard 3" loading="lazy" />
+        <figcaption>Admin Dashboard — Screen 3 of 4</figcaption>
+      </figure>
+      <figure>
+        <img src="images/Admin Dashboard (4).png" alt="Admin Dashboard 4" loading="lazy" />
+        <figcaption>Admin Dashboard — Screen 4 of 4</figcaption>
+      </figure>
+    </div>
+    <footer>
+      <a href="../../index.html#contact">Let's build something together &rarr;</a>
+    </footer>
+  </div>
+</body>
+</html>
